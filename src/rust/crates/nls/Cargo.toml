@@ -1,0 +1,12 @@
+[package]
+name = "nls"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "nls"
+
+[dependencies]
+common = { path = "../common" }
+clap.workspace = true
+anyhow.workspace = true

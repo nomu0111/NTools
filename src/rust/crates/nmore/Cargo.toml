@@ -1,0 +1,12 @@
+[package]
+name = "nmore"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "nmore"
+
+[dependencies]
+common = { path = "../common" }
+clap.workspace = true
+anyhow.workspace = true

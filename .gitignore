@@ -8,6 +8,9 @@
 *.so
 *.dylib
 
+# Rust binary
+src/rust/target
+
 # Test binary, built with `go test -c`
 *.test
 
